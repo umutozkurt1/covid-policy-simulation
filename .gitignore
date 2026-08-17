@@ -1,0 +1,12 @@
+# MATLAB
+*.asv
+*.m~
+*.mat
+*.mex*
+slprj/
+octave-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+__MACOSX/
